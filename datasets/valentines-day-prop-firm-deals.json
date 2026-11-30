@@ -263,7 +263,7 @@
     "deal_id": 11153,
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
-    "title": "20% Price Reduction on Trading Challenges",
+    "title": "20% Price Reduction on Trading Challenges (code PFD)",
     "event": "Valentine's Day",
     "offer_type": "coupon",
     "scope": [
@@ -271,7 +271,7 @@
     ],
     "discount_value": "20%",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "date_published": "2026-02-13",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-valentines-day-deal-20-percent-off/",
