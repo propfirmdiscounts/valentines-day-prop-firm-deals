@@ -17,7 +17,7 @@ As of December 2026, the biggest verified Valentine's Day discount codes in the 
 | 7 | QT Funded | PFDDEAL | 50% | QT Funded Valentine's Deal: 45% Off + Bonus Account | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-valentines-day-promotion/) | Ended | [QT Funded Page](https://propfirmdiscount.com/prop-firm/qt-funded/) |
 | 8 | ThinkCapital | PFD | 20% | 20% Price Reduction on Trading Challenges (code PFD) | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-valentines-day-deal-20-percent-off/) | Ended | [ThinkCapital Page](https://propfirmdiscount.com/prop-firm/thinkcapital/) |
 | 9 | Top One Futures | PFD | 60% | Valentine's Day Special: Up to 60% Off Challenge Pricing (code PFD) | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-valentines-day-promotion/) | Ended | [Top One Futures Page](https://propfirmdiscount.com/prop-firm/top-one-futures/) |
-| 10 | Blue Guardian | PFD | 40% | Valentine's Deal: 40% Price Drop on Challenges + 200% Refund (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-valentines-day-40-off/) | Ended | [Blue Guardian Page](https://propfirmdiscount.com/prop-firm/blue-guardian/) |
+| 10 | Blue Guardian Futures | PFD | 70% | Valentine's Day Promotion: 70% Off Evaluation Entry Fees (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-valentines-day-70-percent-off/) | Ended | [Blue Guardian Futures Page](https://propfirmdiscount.com/prop-firm/blue-guardian-futures/) |
 
 The latest recorded Valentine's Day-tagged promotion is Bullwaves Prime offering 30% Off Challenge Fees for Valentine's Day Special, published on February 16, 2026. The offer has since ended.
 
