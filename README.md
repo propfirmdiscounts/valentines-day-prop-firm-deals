@@ -1,23 +1,25 @@
-# Valentine's Day Prop Firm Deals & Discount Codes (2026)
+# Valentine's Day Prop Firm Deals & Discount Codes (2027)
 
 Explore Valentine's Day prop firm deals and discount codes from 24 proprietary trading firms, with 30 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of December 2026, the biggest verified Valentine's Day discount codes in the 2026 season are 80% OFF with code PFD at Phidias Propfirm, 70% OFF with code PFD at Blue Guardian Futures, 60% OFF with code PFD at Earn2Trade, 60% OFF with code PFD at Top One Futures, and 40% OFF with code PFD at Blue Guardian.
+As of January 2027, the biggest verified Valentine's Day discount codes in the 2026 season are 80% OFF with code PFD at Phidias Propfirm, 70% OFF with code PFD at Blue Guardian Futures, 60% OFF with code PFD at Earn2Trade, 60% OFF with code PFD at Top One Futures, and 40% OFF with code PFD at Blue Guardian.
+
+**The Valentine's Day 2027 season is coming soon.** The last season that ran was 2026: 30 deals from 24 firms, published 2026-02-02 to 2026-02-16. Discount codes are not seasonal — every one below works today — and new 2027 Valentine's Day deals appear here as they are published, so check back for the lineup.
 
 ## Prop Firms with the Highest Valentine's Day Discounts 2026
 
 | # | Prop firm | Exclusive code | Code discount (Standing) | Latest Valentine's Day deal | Deal link | Expires | Firm page |
 |---|---|---|---|---|---|---|---|
 | 1 | Phidias Propfirm | PFD | 80% | Valentine's Day Special: 80% Off OTP Accounts and Up to 60% Off Evaluations (code PFD) | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-valentines-day-otp-discount/) | Ended | [Phidias Propfirm Page](https://propfirmdiscount.com/prop-firm/phidias-propfirm/) |
-| 2 | FundingTraders | PFD | 31% | FundingTraders Valentine's Day Special: 31% Off & Profit Split Boost (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-valentines-day-promotion-31-off-bogo/) | Ended | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
-| 3 | Finotive Funding | PFDC | 65% | 40% Discount and Profit Split Boost for Valentine’s Weekend | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-valentines-40-off/) | Ended | [Finotive Funding Page](https://propfirmdiscount.com/prop-firm/finotive-funding/) |
-| 4 | Earn2Trade | PFD | 60% | 60% Off First Two Months & Discounted Account Resets (code PFD) | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-valentines-day-promotion/) | Ended | [Earn2Trade Page](https://propfirmdiscount.com/prop-firm/earn2trade/) |
-| 5 | Atlas Funded | PFD | 50% | 40% Off All Evaluation Accounts for Valentine's Day | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-evaluations-valentines/) | Ended | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
+| 2 | Finotive Funding | PFDC | 65% | 40% Discount and Profit Split Boost for Valentine’s Weekend | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-valentines-40-off/) | Ended | [Finotive Funding Page](https://propfirmdiscount.com/prop-firm/finotive-funding/) |
+| 3 | Earn2Trade | PFD | 60% | 60% Off First Two Months & Discounted Account Resets (code PFD) | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-valentines-day-promotion/) | Ended | [Earn2Trade Page](https://propfirmdiscount.com/prop-firm/earn2trade/) |
+| 4 | Atlas Funded | PFD | 50% | 40% Off All Evaluation Accounts for Valentine's Day | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-evaluations-valentines/) | Ended | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
+| 5 | FundingTraders | PFD | 31% | FundingTraders Valentine's Day Special: 31% Off & Profit Split Boost (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-valentines-day-promotion-31-off-bogo/) | Ended | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
 | 6 | QT Funded | PFDDEAL | 50% | QT Funded Valentine's Deal: 45% Off + Bonus Account | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-valentines-day-promotion/) | Ended | [QT Funded Page](https://propfirmdiscount.com/prop-firm/qt-funded/) |
 | 7 | ThinkCapital | PFD | 20% | 20% Price Reduction on Trading Challenges (code PFD) | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-valentines-day-deal-20-percent-off/) | Ended | [ThinkCapital Page](https://propfirmdiscount.com/prop-firm/thinkcapital/) |
 | 8 | Top One Futures | PFD | 60% | Valentine's Day Special: Up to 60% Off Challenge Pricing (code PFD) | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-valentines-day-promotion/) | Ended | [Top One Futures Page](https://propfirmdiscount.com/prop-firm/top-one-futures/) |
-| 9 | Blue Guardian | PFD | 40% | Valentine's Deal: 40% Price Drop on Challenges + 200% Refund (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-valentines-day-40-off/) | Ended | [Blue Guardian Page](https://propfirmdiscount.com/prop-firm/blue-guardian/) |
-| 10 | Blue Guardian Futures | PFD | 70% | Valentine's Day Promotion: 70% Off Evaluation Entry Fees (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-valentines-day-70-percent-off/) | Ended | [Blue Guardian Futures Page](https://propfirmdiscount.com/prop-firm/blue-guardian-futures/) |
+| 9 | Blue Guardian Futures | PFD | 70% | Valentine's Day Promotion: 70% Off Evaluation Entry Fees (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-valentines-day-70-percent-off/) | Ended | [Blue Guardian Futures Page](https://propfirmdiscount.com/prop-firm/blue-guardian-futures/) |
+| 10 | AquaFunded | PFD | 35% | AquaFunded Valentine's Deal: 45% Off & 150% Refund | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-valentines-sale-45-off-instant-funding/) | Ended | [AquaFunded Page](https://propfirmdiscount.com/prop-firm/aquafunded/) |
 
 The latest recorded Valentine's Day-tagged promotion is Bullwaves Prime offering 30% Off Challenge Fees for Valentine's Day Special, published on February 16, 2026. The offer has since ended.
 
